@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulation de Téléphone Moderne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="phone">
+        
+        <div id="notch"></div>
+        
+        <div id="status-bar">
+            <span id="hour">15:49</span>
+            
+            <span class="status-icons">
+                <span class="network-signal">
+                    <div class="signal-bar"></div>
+                    <div class="signal-bar"></div>
+                    <div class="signal-bar"></div>
+                    <div class="signal-bar"></div>
+                </span>
+                <span class="network-type">(4g)</span>
+            </span>
+            
+            <span class="status-icons">
+                <div id="battery">
+                    <div id="battery-level" style="width: 100%;"></div>
+                </div>
+            </span>
+        </div>
+
+        <div id="home">
+            <div class="app-icon" data-app="notes"><img src="./assets/notes.png" alt="Notes"></div>
+            <div class="app-icon" data-app="calculator"><img src="./assets/calc.png" alt="Calculatrice"></div>
+        </div>
+
+        <div id="app-window" style="display: none;">
+            <h2 style="padding: 20px;">Chargement de l'application...</h2>
+        </div>
+
+        <div id="home-indicator"></div>
+
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
